@@ -10,3 +10,4 @@ The interface uses keyboard and mouse inputs:
     - Used to click in the ball to get its color
 
 ![Ball example](https://i.imgur.com/mOw81V4.png)
+(example frame from the calibration rosbag)
